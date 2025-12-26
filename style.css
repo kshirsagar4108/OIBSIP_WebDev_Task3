@@ -1,0 +1,100 @@
+*{
+    margin : 0;
+    padding : 0; 
+    box-sizing: border-box;
+    font-family: 'aeonik' ,sans-serif;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height:100%;
+    width:100%;
+    background-color:#f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#section{
+    background-color: white;
+    height:400px;
+    width: 500px;
+    padding:40px;
+    border-radius: 20px;
+    box-shadow: 5px 20px 30px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+#section h1{
+    font-size: 40px;
+    font-weight: 400;
+}
+#output{
+    height:50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: right;
+}
+#input{
+    height:50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: right;
+}
+#output h3{
+    font-size:22px;
+    font-weight: 300;
+}
+#input h3{
+    font-size:22px;
+    font-weight: 300;
+}
+.control{
+    display: flex;
+    gap:20px;
+    margin-top: 10px;
+}
+.control input{
+    height:40px;
+    width:160px;
+    font-size: 20px;
+    padding: 5px;
+}
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 150px;
+}
+.control section{
+    height:40px;
+    width: 150px;
+    font-size:20px;
+    padding:5px;
+}
+.control section option {
+    background-color: #f8f8f8;
+}
+button{
+    height:40px;
+    width:330px;
+    background-color: rgb(0, 157, 255);
+    border-radius: 6px;
+    border: 1px solid black;
+    color: #f8f8f8;
+    font-size: 20px;
+    margin-top: 10px;
+}
+#line{
+    height:2px;
+    width:330px;
+    background-color: rgba(128, 128, 128, 0.342);
+    margin-top: 10px;
+}
